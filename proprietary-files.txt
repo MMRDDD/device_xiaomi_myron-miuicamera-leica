@@ -1,7 +1,17 @@
-# All unpinned blobs below are extracted from myron OS4.0.0.33.XPMCNXM
+# All unpinned blobs below are extracted from pudding OS4.0.2.0.XPCCNXM
 
 product/priv-app/MiuiCamera/MiuiCamera.apk:system/priv-app/MiuiCamera/MiuiCamera.apk
 system_ext/lib64/libcamera_algoup_jni.xiaomi.so:system/lib64/libcamera_algoup_jni.xiaomi.so
 system_ext/lib64/libcamera_mianode_jni.xiaomi.so:system/lib64/libcamera_mianode_jni.xiaomi.so
 system_ext/lib64/libmicampostproc_client.so:system/lib64/libmicampostproc_client.so
 system_ext/lib64/vendor.xiaomi.hardware.campostproc@1.0.so:system/lib64/vendor.xiaomi.hardware.campostproc@1.0.so
+
+# vendor
+odm/etc/camera/aipurecolor_sim.dlc
+odm/etc/camera/leica_filter_param.bin
+odm/etc/camera/mage_facecolor_cl.bin
+odm/lib64/camera/components/libmipurecolor.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.extendbuffer.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.facecolor.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.mileicafilter.so
+odm/lib64/libFaceColor.so

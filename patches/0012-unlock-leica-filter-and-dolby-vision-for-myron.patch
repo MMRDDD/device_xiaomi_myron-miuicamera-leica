@@ -1,7 +1,7 @@
 From 24b636360c71e83f704670cba7bab21bc9163a7a Mon Sep 17 00:00:00 2001
 From: lolipuru <banstellazz@gmail.com>
 Date: Thu, 10 Dec 2026 17:51:43 +0700
-Subject: [PATCH 12/13] unlock leica filter and dolby vision for myron
+Subject: [PATCH 12/16] unlock leica filter and dolby vision for myron
 
 ---
  .../android/camera/compat/MyronLeica.smali    | 1683 +++++++++++++++++

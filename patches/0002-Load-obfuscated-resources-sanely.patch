@@ -1,7 +1,7 @@
 From b42a4a82947180f48447d3c7a045e6f5129f8065 Mon Sep 17 00:00:00 2001
 From: AdarshGrewal <adarshgrewal@gmail.com>
 Date: Wed, 3 Jun 2026 16:42:54 +0530
-Subject: [PATCH 02/13] Load obfuscated resources sanely
+Subject: [PATCH 02/16] Load obfuscated resources sanely
 
 ---
  smali_classes4/Sf/a.smali | 19 ++++++++++++++++++-

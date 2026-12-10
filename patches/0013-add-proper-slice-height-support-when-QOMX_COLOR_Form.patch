@@ -1,7 +1,7 @@
 From 0573166b6b952c44157128559ee32a04c9d3c4e1 Mon Sep 17 00:00:00 2001
 From: lolipuru <banstellazz@gmail.com>
 Date: Thu, 10 Dec 2026 11:24:02 +0700
-Subject: [PATCH 13/13] add proper slice-height support when
+Subject: [PATCH 13/16] add proper slice-height support when
  QOMX_COLOR_FormatYUV420PackedSemiPlanar32m is uses
 
 ---

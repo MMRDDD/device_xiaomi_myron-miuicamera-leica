@@ -1,7 +1,7 @@
 From 82a6239bfd4893e3a8a4ad1370293f3232a83571 Mon Sep 17 00:00:00 2001
 From: lolipuru <banstellazz@gmail.com>
 Date: Thu, 10 Dec 2026 08:55:27 +0700
-Subject: [PATCH 08/13] Preserve ZoomMap buffer dimensions
+Subject: [PATCH 08/16] Preserve ZoomMap buffer dimensions
 
 Set camera output usage on the ZoomMap consumer before creating its surface.
 This keeps CameraService from rounding its private dimensions to a standard

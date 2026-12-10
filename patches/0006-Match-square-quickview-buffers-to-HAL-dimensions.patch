@@ -1,7 +1,7 @@
 From 0feb97a1217de08b1b1f6907e9bfda94930cba60 Mon Sep 17 00:00:00 2001
 From: lolipuru <banstellazz@gmail.com>
 Date: Thu, 10 Dec 2026 08:54:18 +0700
-Subject: [PATCH 06/13] Match square quickview buffers to HAL dimensions
+Subject: [PATCH 06/16] Match square quickview buffers to HAL dimensions
 
 The rear HAL copies a 1280x960 image into the early YUV buffer. Reading it as
 1080x1080 produces striped thumbnails. Request 1280x960 and use the existing

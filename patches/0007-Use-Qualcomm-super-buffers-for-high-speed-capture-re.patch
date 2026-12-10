@@ -1,7 +1,7 @@
 From 8031213773d6277a00c19919d07eb48734351af2 Mon Sep 17 00:00:00 2001
 From: lolipuru <banstellazz@gmail.com>
 Date: Thu, 10 Dec 2026 08:54:55 +0700
-Subject: [PATCH 07/13] Use Qualcomm super buffers for high-speed capture
+Subject: [PATCH 07/16] Use Qualcomm super buffers for high-speed capture
  requests
 
 Use the app's high-speed request builder on Qualcomm devices. It reads the

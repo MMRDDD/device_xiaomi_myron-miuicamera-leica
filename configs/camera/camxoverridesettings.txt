@@ -709,6 +709,7 @@ enableDolbyVisionHDR=TRUE
 isDolbyHDREISSupported=TRUE
 VNAIULLSupport=TRUE
 enableInSensorZoomLockAF=TRUE
+isLeicaTriggerNeeded=TRUE
 
 ########################################################
 # PPSM Team Controlled

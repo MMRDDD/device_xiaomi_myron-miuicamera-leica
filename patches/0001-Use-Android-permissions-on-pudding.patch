@@ -1,0 +1,39 @@
+From: buildbot <noreply@github.com>
+Subject: [PATCH] Use Android permissions on pudding
+
+Select the standard permission flow on pudding because the HyperOS
+Security Center consent activity is unavailable on this ROM.
+
+diff --git a/smali_classes4/Te/b.smali b/smali_classes4/Te/b.smali
+--- a/smali_classes4/Te/b.smali
++++ b/smali_classes4/Te/b.smali
+@@ -940,26 +940,9 @@
+ .method public final A0()Z
+     .locals 1
+
+-    invoke-static {}, LFe/c;->n()Z
+-
+-    move-result v0
+-
+-    if-eqz v0, :cond_0
+-
+-    invoke-virtual {p0}, LTe/b;->H()Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+-    const/4 p0, 0x0
+-
+-    return p0
++    const/4 v0, 0x0
++
++    return v0
+ .end method
+
+ .method public final A1()Z

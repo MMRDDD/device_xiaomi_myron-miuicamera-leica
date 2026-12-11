@@ -3,6 +3,7 @@ binder_call(miuicamera_app, hal_camera_default)
 binder_call(miuicamera_app, hal_misys_vendor)
 binder_call(hal_misys_vendor, miuicamera_app)
 
+hal_client_domain(miuicamera_app, hal_quickcamera)
 hal_client_domain(miuicamera_app, vendor_hal_dspmanager)
 hal_client_domain(miuicamera_app, vendor_hal_qspmhal)
 hal_client_domain(miuicamera_app, vendor_hal_unsignedhexlp)

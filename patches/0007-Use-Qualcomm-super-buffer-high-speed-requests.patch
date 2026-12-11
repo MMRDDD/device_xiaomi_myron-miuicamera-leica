@@ -1,0 +1,22 @@
+Subject: [PATCH] Use Qualcomm super-buffer high-speed requests
+
+diff --git a/smali_classes4/n9/B0.smali b/smali_classes4/n9/B0.smali
+--- a/smali_classes4/n9/B0.smali
++++ b/smali_classes4/n9/B0.smali
+@@ -12862,7 +12862,7 @@
+
+     sget-boolean v0, LTe/c;->j:Z
+
+-    if-eqz v0, :cond_1
++    if-nez v0, :cond_1
+
+     iget-object v0, p0, Ln9/B0;->x:Landroid/hardware/camera2/CameraCaptureSession;
+
+@@ -25140,6 +25140,6 @@
+
+     sget-boolean v6, LTe/c;->j:Z
+
+-    if-eqz v6, :cond_5
++    if-nez v6, :cond_5
+
+     iget-object v6, p0, Ln9/B0;->G:Ln9/h0;

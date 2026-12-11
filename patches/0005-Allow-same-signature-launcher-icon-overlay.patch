@@ -1,0 +1,11 @@
+--- a/res/values/overlayable.xml
++++ b/res/values/overlayable.xml
+@@ -4,5 +4,8 @@
+         <policy type="public">
+             <item type="drawable" name="gallery_logo_8k" />
+         </policy>
++        <policy type="signature">
++            <item type="mipmap" name="fmm" />
++        </policy>
+     </overlayable>
+ </resources>

@@ -424,7 +424,7 @@ LockAFCount=3
 InSensorZoomLockAFCount=3
 
 #Ultra Raw
-isUltraRawSupported=false
+isUltraRawSupported=true
 #HD Raw
 isHdRawSupported=true
 #UltraRawFeatureMask
@@ -434,7 +434,7 @@ isHdRawSupported=true
 #Bit[4]-[7]   - UltraRaw support Frames
 #Bit[8]-[11]  - 50M UltraRaw support Frames
 #Bit[12]      - not support 50M UltraRaw
-UltraRawFeatureMask=0x7
+UltraRawFeatureMask=0x1347
 
 #########################################
 

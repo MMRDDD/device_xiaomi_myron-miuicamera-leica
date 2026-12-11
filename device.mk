@@ -22,6 +22,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/camera/xiaomi/leicasnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/leicasnapshot.json \
     $(LOCAL_PATH)/configs/camera/xiaomi/manualpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualpreview.json \
     $(LOCAL_PATH)/configs/camera/xiaomi/manualsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualsnapshot.json \
+    $(LOCAL_PATH)/configs/camera/xiaomi/mivivendorstreamconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivivendorstreamconfig.json \
     $(LOCAL_PATH)/configs/camera/xiaomi/satburstsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satburstsnapshot.json \
     $(LOCAL_PATH)/configs/camera/xiaomi/satpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satpreview.json \
     $(LOCAL_PATH)/configs/camera/xiaomi/satsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/satsnapshot.json

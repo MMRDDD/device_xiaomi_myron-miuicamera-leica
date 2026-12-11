@@ -82,7 +82,7 @@ enableAutoHDRCapability=1
 VideoHDRPreferredMode=1
 VideoHdrEnableSupported=FALSE
 #Video HDR Support Caps -- 1:REAR, 2:FRONT, 5:720P, 6:1080P, 8:4K
-VideoHdrConfigurations=1@8@24|1@5@30|1@6@30|1@8@30|2@5@30|2@6@30
+VideoHdrConfigurations=1@8@24|1@5@30|1@6@30|1@8@30|2@5@30|2@6@30|2@8@30
 isFrontVHdrSupported=TRUE
 
 #InSensorZoom
@@ -168,11 +168,11 @@ sessionMaxFlushWaitTime=1000
 # 0000 1000 front support flash
 # 0001 0000 rear remove icon and default enable
 # 0010 0000 front remove icon and default enable
-VideoHDRSupportFeature=0x30
+VideoHDRSupportFeature=0x10
 
 #HLG:100  HDR10:010  HDR10+:001  HLG|HDR10:110  HLG|HDR10+:101
-VideoHdrAvailableConfigurations=001:1080P@30|001:1080P@60|001:4K@30
-VideoHdrAvailableConfigurationsForFontCamera=001:1080P@30|001:1080P@60|001:4K@30
+VideoHdrAvailableConfigurations=101:1080P@30|101:1080P@60|101:4K@24|101:4K@30|101:4K@60
+VideoHdrAvailableConfigurationsForFontCamera=101:1080P@30|101:1080P@60|101:4K@30
 
 # Video SAT
 # 720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@24 0x80
@@ -182,7 +182,7 @@ videoSATSupportedRange=0x8F9F
 enablePostZoomFOV=1
 maxDigitalZoom=100.0
 minDigitalZoomVideo=0.7
-maxDigitalZoomVideo=10.0
+maxDigitalZoomVideo=15.0
 enableOverrideOFEOutputROI=0x3
 validateOverrideOFEOutputROIUsingOEMConfig=0x1
 enableSatZoomingButton=TRUE
@@ -279,7 +279,7 @@ motionEndThresForSOTSkipFrameCtrl=0
 # 0000 0010 sat SuperEIS
 videoSuperEisSupportFeature=0x1
 #Video SuperEis Support Caps -- 1:REAR, 2:FRONT, 5:720P, 6:1080P, 7:2.8K, 8:4K
-VideoSuperEisQuality=1@6@30|1@7@30
+VideoSuperEisQuality=1@6@30|1@7@30|3@6@30|3@7@30
 
 #Dynamic Fps Support
 is30fpsDynamicSupported=TRUE
@@ -462,11 +462,11 @@ oisSyncModeVideo=0x0
 oisSyncModePhoto=0x1
 
 ## EHDR
-#supportHDRPreviewFusion=TRUE
+supportHDRPreviewFusion=TRUE
 #HDRFusionForceEnable=FALSE
 
 ##Enable Multi Level Insensor zoom
-#enableMultiLevelInSensorZoom=TRUE
+enableMultiLevelInSensorZoom=TRUE
 
 # Enable PixelStatsNode
 enablePixelStatsNode=TRUE
@@ -558,8 +558,8 @@ SelectTuningDataByRegion=TRUE
 NeedCNTuningDataRegion=HK|TW|MO|JP|MM|TH|KH|LA|VN|PH|MY|SG|BN|ID|TL|IN|KR
 
 ##bit[2]=PreviewEffect  bit[1]=SAT  bit[0]=VideoHDR
-#allLensDolbySupport=TRUE;
-#allLensDolbyConfig=7:1080P@30|7:1080P@60|7:4K@24|7:4K@30|7:4K@60
+allLensDolbySupport=TRUE;
+allLensDolbyConfig=15:1080P@30|15:1080P@60|15:4K@24|15:4K@30|15:4K@60
 
 #enable aihighlight
 enableAIHighLight=FALSE
@@ -704,6 +704,11 @@ smartSceneFeature=1
 # smart Scene Threshold 5--720P,6--1080P,8--4K,
 smartSceneThreshold=5@30|5@60|6@24|6@30|6@60|7@30|7@60|8@24|8@30|8@60
 
+# pudding (Xiaomi 17) camera flags
+enableDolbyVisionHDR=TRUE
+isDolbyHDREISSupported=TRUE
+VNAIULLSupport=TRUE
+enableInSensorZoomLockAF=TRUE
 
 ########################################################
 # PPSM Team Controlled
